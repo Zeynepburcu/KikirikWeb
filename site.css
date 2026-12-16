@@ -98,6 +98,8 @@ section.block.alt { background: #fff; }
 .lang-chip.tr .dot { background: #E53935; }
 .lang-chip.en .dot { background: #1E63C6; }
 .lang-chip.de .dot { background: #F2A900; }
+.lang-chip.es .dot { background: #C60B1E; }
+.lang-chip .new { font-size: .72rem; font-weight: 900; text-transform: uppercase; letter-spacing: .05em; background: #43A047; color: #fff; padding: 2px 8px; border-radius: 999px; }
 .lang-chip.off { background: #F3EEE4; color: #A79C8B; box-shadow: none; }
 .lang-chip.off .dot { background: var(--grey); }
 .lang-chip .soon { font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; background: #E6DED0; color: #8C8170; padding: 2px 8px; border-radius: 999px; }
@@ -161,5 +163,5 @@ footer a { color: var(--ink-soft); font-weight: 700; }
   .lang-grid { gap: 10px; }
   .lang-chip { font-size: .95rem; padding: 8px 14px 8px 8px; gap: 8px; }
   .lang-chip .dot { width: 30px; height: 30px; font-size: .72rem; }
-  .lang-chip .soon { font-size: .62rem; padding: 2px 6px; }
+  .lang-chip .soon, .lang-chip .new { font-size: .62rem; padding: 2px 6px; }
 }
