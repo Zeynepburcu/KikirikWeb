@@ -1,8 +1,8 @@
-// Kikirik website: switches the page between Türkçe, English and Deutsch.
+// Kikirik website: switches the page between Türkçe, English, Deutsch and Español.
 // Text comes either from window.T[lang][key] (elements with data-t="key")
-// or from whole blocks marked data-only="tr|en|de".
+// or from whole blocks marked data-only="tr|en|de|es".
 (function () {
-  var LANGS = ['tr', 'en', 'de'];
+  var LANGS = ['tr', 'en', 'de', 'es'];
 
   function pick() {
     var q = new URLSearchParams(location.search).get('lang');
